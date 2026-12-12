@@ -3,61 +3,61 @@
 
 B_STATAFF
 
-	A_01=99553690
+	A_01=109927215
 	MP_01=0
-	Macchina accesa         		 27653h 48m 10s
+	Macchina accesa         		 30535h 20m 15s
 
-	A_02=64079351
+	A_02=72483703
 	MP_02=0
-	Macchina in emergenza   		 17799h 49m 11s
+	Macchina in emergenza   		 20134h 21m 43s
 
-	A_03=2187025
+	A_03=2394665
 	MP_03=0
-	Macchina in manuale     		   607h 30m 25s
+	Macchina in manuale     		   665h 11m  5s
 
-	A_04=26561
+	A_04=31881
 	MP_04=0
-	Macchina in MDI         		     7h 22m 41s
+	Macchina in MDI         		     8h 51m 21s
 
-	A_05=225894
+	A_05=252811
 	MP_05=0
-	Macchina in azz.automat.		    62h 44m 54s
+	Macchina in azz.automat.		    70h 13m 31s
 
-	A_06=32592048
+	A_06=34293972
 	MP_06=0
-	Macchina in automatico  		  9053h 20m 48s
+	Macchina in automatico  		  9526h  6m 12s
 
-	A_07=434576
+	A_07=461218
 	MP_07=0
-	Macchina in attrezzaggio		   120h 42m 56s
+	Macchina in attrezzaggio		   128h  6m 58s
 
-	A_08=19433950
+	A_08=20614243
 	MP_08=0
-	Assi in moto            		  5398h 19m 10s
+	Assi in moto            		  5726h 10m 43s
 
-	A_09=9226958
+	A_09=9298072
 	MP_09=0
-	Macchina in lav.foratura		  2563h  2m 38s
+	Macchina in lav.foratura		  2582h 47m 52s
 
-	A_10=9436209
+	A_10=10520413
 	MP_10=0
-	Macchina in lav.pantogr.		  2621h 10m  9s
+	Macchina in lav.pantogr.		  2922h 20m 13s
 
-	A_11=393174
+	A_11=398323
 	MP_11=0
-	Numero pannelli         	393174	
+	Numero pannelli         	398323	
 
-	A_12=52858382
+	A_12=55725744
 	MP_12=0
-	Pompa vuoto 1          		 14682h 53m  2s
+	Pompa vuoto 1          		 15479h 22m 24s
 
-	A_13=3929
+	A_13=4350
 	MP_13=0
-	Pompa vuoto 2          		     1h  5m 29s
+	Pompa vuoto 2          		     1h 12m 30s
 
-	A_14=18444123
+	A_14=0
 	MP_14=0
-	Range inverter1 MIN     		  5123h 22m  3s
+	Range inverter1 MIN     		     0h  0m  0s
 
 	A_15=0
 	MP_15=0
@@ -87,17 +87,17 @@ B_STATAFF
 	MP_21=0
 	Range inverter2 EXTRA   		     0h  0m  0s
 
-	A_22=8016774
+	A_22=8833077
 	MP_22=0
-	Pantografo 1           		  2226h 52m 54s
+	Pantografo 1           		  2453h 37m 57s
 
-	A_23=1542427
+	A_23=1826675
 	MP_23=0
-	Pantografo 2           		   428h 27m  7s
+	Pantografo 2           		   507h 24m 35s
 
-	A_24=1542299
+	A_24=1826547
 	MP_24=0
-	Pantografo 3           		   428h 24m 59s
+	Pantografo 3           		   507h 22m 27s
 
 	A_28=0
 	MP_28=0
